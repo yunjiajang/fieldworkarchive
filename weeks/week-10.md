@@ -13,8 +13,8 @@ permalink: /weeks/week-10/
 
 放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
 ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5072.JPG' | relative_url }})
-![共同繪製的教室導航地圖]({{ '/assets/images/IMG_4774.JPG' | relative_url }})
-![共同繪製的教室導航地圖]({{ '/assets/images/IMG_4774.JPG' | relative_url }})
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5070.JPG' | relative_url }})
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5069.JPG | relative_url }})
 
 ## FRICTION｜摩擦
 
