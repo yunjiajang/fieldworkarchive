@@ -32,6 +32,9 @@ permalink: /weeks/week-09/
 放入草圖、結構圖、介面畫面、製作過程及實際測試照片。
 
 若有影片、聲音或互動版本，請附上連結。
+![共同繪製的教室導航地圖]({{ '/assets/images/' | relative_url }})
+![共同繪製的教室導航地圖]({{ '/assets/images/' | relative_url }})
+![共同繪製的教室導航地圖]({{ '/assets/images/' | relative_url }})
 
 ## FIELD TEST｜一次具體測試
 
