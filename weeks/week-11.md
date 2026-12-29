@@ -10,10 +10,11 @@ permalink: /weeks/week-11/
 > 請保留具體的現場、材料、語句或身體感受。
 
 ## TRACE｜痕跡
-![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5072.JPG' | relative_url }})
-![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5070.JPG' | relative_url }})
-![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5069.JPG'| relative_url }})
-
+放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。 
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5072.JPG' | relative_url }}) 
+本週各組重新設計『時鐘』。時鐘在我的印象中，似乎是用來規範我什麼時間應該做什麼事情，如果時鐘的設計不是用來工作，而是休息呢？拿掉鐘面原有的數字，在上面貼滿了大家對於休息的想像。 
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5070.JPG' | relative_url }}) 
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5069.JPG | relative_url }}) 同學透過清洗蛋殼的過程加上實際計時的時間刻度，透過身體勞動來當作時間的單位。
 ## FRICTION｜摩擦
 
 描述一個沒有如預期發生的瞬間。
