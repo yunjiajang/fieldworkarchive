@@ -7,3 +7,4 @@ permalink: /weeks/week-14/
 
 # 準備日
 https://miro.com/app/board/uXjVEIOmIoc=/ 
+整理過去的作品
