@@ -12,9 +12,11 @@ permalink: /weeks/week-15/
 ## TRACE｜痕跡
 
 放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
-![共同繪製的教室導航地圖]({{ '/assets/images/IMG_2749.JPG' | relative_url }}) 
-![共同繪製的教室導航地圖]({{ '/assets/images/IMG_2749.JPG' | relative_url }}) 
-![共同繪製的教室導航地圖]({{ '/assets/images/IMG_2749.JPG' | relative_url }}) 
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5512 2.JPG' | relative_url }}) 
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5519 2.JPG' | relative_url }}) 
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5541 2.JPG' | relative_url }}) 
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5545 2.jpg' | relative_url }}) 
+
 
 ## FRICTION｜摩擦
 
