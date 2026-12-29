@@ -6,4 +6,4 @@ permalink: /weeks/week-14/
 <span class="label">WEEK 14</span>
 
 # 準備日
-
+https://miro.com/app/board/uXjVEIOmIoc=/ 
