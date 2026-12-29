@@ -13,8 +13,8 @@ permalink: /weeks/week-12/
 ## TRACE｜痕跡
 
 放入 1–3 張圖片，並為每張圖片寫下具體說明：何時、何地、發生了什麼，以及為什麼留下它。
-![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5072.JPG' | relative_url }}) 
-
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5229.JPG' | relative_url }}) 
+![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5239.JPG' | relative_url }}) 
 ## FRICTION｜摩擦
 
 描述一個沒有如預期發生的瞬間。
