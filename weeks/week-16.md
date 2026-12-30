@@ -39,9 +39,19 @@ permalink: /weeks/week-16/
 ## DOCUMENTATION｜作品紀錄
 
 放入能夠理解作品空間、尺度、材料與互動關係的圖片。
- ![共同繪製的教室導航地圖]({{ '/assets/images/' | relative_url }})
- ![共同繪製的教室導航地圖]({{ '/assets/images/' | relative_url }})
- ![共同繪製的教室導航地圖]({{ '/assets/images/' | relative_url }})
+錯過紀錄的評圖日，
+評圖後的自我對話當作這次實驗階段性的紀錄，
+調整後希望長出不一樣的根莖。
+
+ ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5753.JPG' | relative_url }})
+透過自問自答來釐清這件創作，如果把觀者的觀看方式一並思考，那麼作品在空間的呈現時如何產生一種敘事？
+ ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5754.JPG' | relative_url }})
+有沒有一種打卡機制，可以同時呈現標準時間與體感時間？
+ ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5755.JPG' | relative_url }})
+ 練習對作品提問，再回頭來思考自己的創作。
+ ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5756.JPG' | relative_url }})
+ ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5756.JPG' | relative_url }})
+
 建議包含：
 
 1. 作品全景
