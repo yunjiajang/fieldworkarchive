@@ -50,7 +50,7 @@ permalink: /weeks/week-16/
  ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5755.JPG' | relative_url }})
  練習對作品提問，再回頭來思考自己的創作。
  ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5756.JPG' | relative_url }})
- ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5756.JPG' | relative_url }})
+ ![共同繪製的教室導航地圖]({{ '/assets/images/IMG_5760.jpg' | relative_url }})
 
 建議包含：
 
