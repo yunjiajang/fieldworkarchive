@@ -39,7 +39,9 @@ permalink: /weeks/week-16/
 ## DOCUMENTATION｜作品紀錄
 
 放入能夠理解作品空間、尺度、材料與互動關係的圖片。
-
+ ![共同繪製的教室導航地圖]({{ '/assets/images/' | relative_url }})
+ ![共同繪製的教室導航地圖]({{ '/assets/images/' | relative_url }})
+ ![共同繪製的教室導航地圖]({{ '/assets/images/' | relative_url }})
 建議包含：
 
 1. 作品全景
